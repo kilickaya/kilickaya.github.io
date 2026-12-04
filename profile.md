@@ -36,7 +36,7 @@ Research focus: Physical AI & Robot Vision
 
 ### Agendia
 
-ML Researcher · 2023 — October 2026
+ML Researcher · 2023 — September 2026
 
 Research focus: Biomarker Discovery
 
