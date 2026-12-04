@@ -201,7 +201,7 @@ def read_profile(doc):
         'sourceNotes': [
             'Research goals describe a direction of work, not a claim of solved or deployed capabilities.',
             'Dates retain their available precision. A null endDate for a current role means ongoing; other null fields mean no value is supplied on the website.',
-            'The linked CV was supplied by Mert on 12 November 2026.',
+            'The linked CV was compiled from Mert’s Overleaf project on 4 December 2026.',
             'The ESMO 2026 abstract is linked to Agendia’s publication page. Its presenter is credited separately; the full author list and journal/DOI record are not supplied.',
             'The publication archive is the archive on this website, not a claim to include every subsequent work.',
             'Patent citation labels are preserved from the original archive and are not independently verified jurisdiction or grant dates.',
@@ -249,7 +249,8 @@ def schema(profile, title):
 
 def markdown(profile):
     current, edu = profile['currentRole'], profile['education']
-    out = [f"# {profile['name']}", f"> {profile['identity']}. {current['roleTitle']} at {current['organization']}.",
+    identity_prefix = f"{profile['identity']}. " if profile['identity'] != current['roleTitle'] else ""
+    out = [f"# {profile['name']}", f"> {identity_prefix}{current['roleTitle']} at {current['organization']}.",
            profile['researchGoal'], profile['researchOverview'],
            f"Canonical website: {BASE}", '## Education', edu['description'],
            f"- Lab: [{edu['lab']}]({edu['labURL']})",
@@ -343,9 +344,10 @@ def main():
     profile = read_profile(doc)
     graph = schema(profile, doc.first('title').text())
     current = profile['currentRole']
+    identity_prefix = f"{profile['identity']}. " if profile['identity'] != current['roleTitle'] else ""
     llms = f'''# {profile['name']}
 
-> {profile['identity']}. {current['roleTitle']} at {current['organization']} since {current['startDate']}. PhD in computer vision, University of Amsterdam; supervised by {profile['education']['supervisor']['name']}.
+> {identity_prefix}{current['roleTitle']} at {current['organization']} since {current['startDate']}. PhD in computer vision, University of Amsterdam; supervised by {profile['education']['supervisor']['name']}.
 
 {profile['researchGoal']}
 

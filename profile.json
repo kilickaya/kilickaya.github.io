@@ -1,6 +1,6 @@
 {
   "name": "Mert Kilickaya",
-  "identity": "Senior AI Research Engineer",
+  "identity": "Senior Research Scientist",
   "researchGoal": "I am an AI researcher. My goal is to help automate vision. Can we build models that curate their own data, extract their own supervision, and adapt on the fly to changes in the real world?",
   "researchOverview": "I want visual models to take a more active role in their own learning: choosing useful data, learning from new observations, and adapting efficiently as conditions change. This goal connects my work in self-supervised, continual, and vision-language learning with applications from medical diagnostics to industrial visual intelligence.",
   "researchTopics": [
@@ -33,8 +33,8 @@
   ],
   "currentRole": {
     "organization": "Greyparrot",
-    "roleTitle": "Senior Research Engineer",
-    "researchFocus": "Industrial visual intelligence",
+    "roleTitle": "Senior Research Scientist",
+    "researchFocus": "Physical AI & Robot Vision",
     "location": null,
     "dateLabel": "September 2026 — present",
     "startDate": "2026-09",
@@ -52,13 +52,13 @@
       "name": "Arnold Smeulders",
       "url": "https://scholar.google.com/citations?user=aa5Ou7gAAAAJ&hl=en"
     },
-    "description": "I completed my PhD in computer vision at the University of Amsterdam’s Qualcomm Labs, supervised by Arnold Smeulders. Since then, I’ve been working in industry as a research engineer."
+    "description": "I completed my PhD in computer vision at the University of Amsterdam’s Qualcomm Labs, supervised by Arnold Smeulders. Since then, I’ve been working in industry as a researcher."
   },
   "career": [
     {
       "organization": "Greyparrot",
-      "roleTitle": "Senior Research Engineer",
-      "researchFocus": "Industrial visual intelligence",
+      "roleTitle": "Senior Research Scientist",
+      "researchFocus": "Physical AI & Robot Vision",
       "location": null,
       "dateLabel": "September 2026 — present",
       "startDate": "2026-09",
@@ -143,7 +143,7 @@
     },
     {
       "date": "2026-09",
-      "text": "I joined Greyparrot as a Senior Research Engineer.",
+      "text": "I joined Greyparrot as a Senior Research Scientist.",
       "links": []
     }
   ],
@@ -476,7 +476,7 @@
   "sourceNotes": [
     "Research goals describe a direction of work, not a claim of solved or deployed capabilities.",
     "Dates retain their available precision. A null endDate for a current role means ongoing; other null fields mean no value is supplied on the website.",
-    "The linked CV was supplied by Mert on 12 November 2026.",
+    "The linked CV was compiled from Mert’s Overleaf project on 4 December 2026.",
     "The ESMO 2026 abstract is linked to Agendia’s publication page. Its presenter is credited separately; the full author list and journal/DOI record are not supplied.",
     "The publication archive is the archive on this website, not a claim to include every subsequent work.",
     "Patent citation labels are preserved from the original archive and are not independently verified jurisdiction or grant dates."

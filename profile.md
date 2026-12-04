@@ -1,6 +1,6 @@
 # Mert Kilickaya
 
-> Senior AI Research Engineer. Senior Research Engineer at Greyparrot.
+> Senior Research Scientist at Greyparrot.
 
 I am an AI researcher. My goal is to help automate vision. Can we build models that curate their own data, extract their own supervision, and adapt on the fly to changes in the real world?
 
@@ -10,7 +10,7 @@ Canonical website: https://kilickaya.github.io/
 
 ## Education
 
-I completed my PhD in computer vision at the University of Amsterdam’s Qualcomm Labs, supervised by Arnold Smeulders. Since then, I’ve been working in industry as a research engineer.
+I completed my PhD in computer vision at the University of Amsterdam’s Qualcomm Labs, supervised by Arnold Smeulders. Since then, I’ve been working in industry as a researcher.
 
 - Lab: [Qualcomm Labs](https://ivi.fnwi.uva.nl/quva/)
 
@@ -30,9 +30,9 @@ I completed my PhD in computer vision at the University of Amsterdam’s Qualcom
 
 ### Greyparrot
 
-Senior Research Engineer · September 2026 — present
+Senior Research Scientist · September 2026 — present
 
-Research focus: Industrial visual intelligence
+Research focus: Physical AI & Robot Vision
 
 ### Agendia
 
@@ -78,7 +78,7 @@ Location: Netherlands
 
   - [AI-driven digital pathology for the 70-gene recurrence signature](https://agendia.com/agendia-ai-driven-digital-pathology-esmo-2026/)
 
-- **2026-09** — I joined Greyparrot as a Senior Research Engineer.
+- **2026-09** — I joined Greyparrot as a Senior Research Scientist.
 
 - **2024-10** — Honored to be an outstanding reviewer for ECCV'24!
 
@@ -260,7 +260,7 @@ Mert Kilickaya, Noureldien Hussein, Stratis Gavves, Arnold Smeulders
 
 - Dates retain their available precision. A null endDate for a current role means ongoing; other null fields mean no value is supplied on the website.
 
-- The linked CV was supplied by Mert on 12 November 2026.
+- The linked CV was compiled from Mert’s Overleaf project on 4 December 2026.
 
 - The ESMO 2026 abstract is linked to Agendia’s publication page. Its presenter is credited separately; the full author list and journal/DOI record are not supplied.
 

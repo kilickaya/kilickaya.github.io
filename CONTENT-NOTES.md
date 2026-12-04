@@ -2,9 +2,9 @@
 
 The redesign uses the repository's existing research archive and the career update supplied by Mert on 15 October 2026.
 
-- Greyparrot is the current employer. Mert confirmed his title as Senior Research Engineer, starting September 2026. The location has not been supplied.
+- Greyparrot is the current employer. Mert confirmed his title as Senior Research Scientist, starting September 2026. The location has not been supplied.
 - Agendia is a previous employer. The original start year (2023) is retained, and Mert confirmed an end date of October 2026.
-- The linked CV was replaced with Mert’s Desktop `resume_2026.pdf` on 12 November 2026, without modifying the PDF.
+- The linked CV was compiled in Overleaf on 4 December 2026.
 - Publication metadata, author lists, descriptions, links, and patent labels and years are retained from the original site. In particular, the EP4058930A1 patent was labelled “US Patent, 2021”; confirm the jurisdiction and date before correcting it. WO2023117041A1 was labelled “WO Patent, 2022”; its displayed year also needs confirmation.
 - The label “Preprint 2023” is retained for the incremental learning survey. No later publication status has been assumed.
 - News is visible immediately after the bio. The 2023–2024 news is preserved in an “Earlier news” disclosure within that section.
@@ -24,17 +24,17 @@ Mert confirmed that Agendia's LBA20, “AI Driven Digital Pathology for the 70 G
 
 ## Research identity
 
-Mert’s current requested header label is “Senior AI Research Engineer.” The bio and research introduction frame data curation, continual learning and adaptation to real-time changes as his research goal, rather than claiming these capabilities are already solved or deployed. This wording updates the personal identity, not historical job titles or publication metadata.
+Mert’s current requested header label is “Senior Research Scientist.” The bio and research introduction frame data curation, continual learning and adaptation to real-time changes as his research goal, rather than claiming these capabilities are already solved or deployed. This wording updates the personal identity, not historical job titles or publication metadata.
 
 ## Career navigation
 
-Both pages label the main navigation link “Experience.” The redundant shortcut and current/previous employer paragraph below the bio were removed at Mert’s request. The career timeline sits after News and before Research, with five roles listed most recent first, preserving the dates, locations, supervisor links and research areas already documented. CV and LinkedIn links sit beside the section introduction. Mert subsequently confirmed the Greyparrot title as Senior Research Engineer and the Agendia end date as October 2026.
+Both pages label the main navigation link “Experience.” The redundant shortcut and current/previous employer paragraph below the bio were removed at Mert’s request. The career timeline sits after News and before Research, with five roles listed most recent first, preserving the dates, locations, supervisor links and research areas already documented. CV and LinkedIn links sit beside the section introduction. Mert subsequently confirmed the Greyparrot title as Senior Research Scientist and the Agendia end date as October 2026.
 
 ## Structured profile and crawler discovery
 
-The homepage includes Schema.org `ProfilePage`, `Person` and `ScholarlyArticle` JSON-LD. It describes the same research identity, current job, education and eight research entries shown on the page. “Senior AI Research Engineer” is the requested header label; “Senior Research Engineer” is the confirmed Greyparrot job title. They are distinct fields.
+The homepage includes Schema.org `ProfilePage`, `Person` and `ScholarlyArticle` JSON-LD. It describes the same research identity, current job, education and eight research entries shown on the page. The header and Greyparrot entry both use “Senior Research Scientist.” Greyparrot’s project is Physical AI & Robot Vision.
 
-`profile.md`, `profile.json`, `llms.txt` and `publications.bib` are generated from the visible HTML by `scripts/build-profile.py`. Career dates retain their original precision, including Agendia's confirmed October 2026 end date. Unknown locations and other absent values are not guessed. The CV is Mert’s updated PDF supplied on 12 November 2026. ESMO 2026 appears in News and Research with available abstract metadata and no inferred full author list. Patent labels remain quoted as original labels rather than treated as verified jurisdictions or grant dates.
+`profile.md`, `profile.json`, `llms.txt` and `publications.bib` are generated from the visible HTML by `scripts/build-profile.py`. Career dates retain their original precision, including Agendia's confirmed October 2026 end date. Unknown locations and other absent values are not guessed. The CV was updated in Overleaf on 4 December 2026. ESMO 2026 appears in News and Research with available abstract metadata and no inferred full author list. Patent labels remain quoted as original labels rather than treated as verified jurisdictions or grant dates.
 
 Canonical and social metadata identify the homepage and photography page. The sitemap lists those two canonical pages without invented freshness dates or priorities. `robots.txt` allows ordinary crawling and points to the sitemap. `llms.txt` is an optional discovery convention; these changes do not guarantee indexing, rankings, or agent recommendations. The visible page remains the source of truth; run `python3 scripts/build-profile.py` after content edits and `--check` to catch stale exports.
 
@@ -64,4 +64,4 @@ On 11 November 2026, Mert supplied an updated CV and confirmed Huawei’s dates 
 
 ## Greyparrot start date correction
 
-On 11 November 2026, Mert corrected his Greyparrot start date to September 2026. The joining news, Experience timeline and generated profiles use this date. The supplied PDF is unchanged.
+On 11 November 2026, Mert corrected his Greyparrot start date to September 2026. The joining news, Experience timeline and generated profiles use this date. The current CV shows the same start date.
