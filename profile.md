@@ -210,6 +210,12 @@ We propose Word-Mover Distance to evaluate image captioning.
 
 ## Patents
 
+### Method for Assessing a Risk of Breast Cancer Recurrence (Agendia)
+
+Ebrahim Hazrati, Mert Kılıçkaya, Roque Rodriguez Outeiral, Brian Michael Hoxeng, Marc Arnaud Hogenbirk, Diederik Wehkamp, Annuska Maria Glas
+
+[WO2025159640A1 · Application published July 2025](https://patents.google.com/patent/WO2025159640A1/en)
+
 ### Visual Image Search via Conversational Interaction (Huawei)
 
 Mert Kilickaya, Baiqiang XIA
