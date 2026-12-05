@@ -74,7 +74,7 @@ Location: Netherlands
 
 ## News
 
-- **2026-10** — Our work at Agendia on AI-driven digital pathology for the 70-gene recurrence signature was presented at ESMO 2026, the most prestigious conference in Oncology. This work is also the subject of a published international patent application, on which I’m named as a co-inventor.
+- **2026-10** — Our work at Agendia on AI-driven digital pathology for the 70-gene recurrence signature was presented at ESMO 2026, the most prestigious conference in Oncology. This work is also the subject of a published international patent application.
 
   - [AI-driven digital pathology for the 70-gene recurrence signature](https://agendia.com/agendia-ai-driven-digital-pathology-esmo-2026/)
 
