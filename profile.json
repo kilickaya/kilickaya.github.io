@@ -5,11 +5,9 @@
   "researchOverview": "I want visual models to take a more active role in their own learning: choosing useful data, learning from new observations, and adapting efficiently as conditions change. This goal connects my work in self-supervised, continual, and vision-language learning with applications from medical diagnostics to industrial visual intelligence.",
   "researchTopics": [
     "Data curation",
-    "Self-supervised visual representation learning",
     "Continual learning",
     "Efficient adaptation",
-    "Multimodal and vision-language learning",
-    "Applied computer vision"
+    "Multimodal and vision-language learning"
   ],
   "url": "https://kilickaya.github.io/",
   "imageURL": "https://kilickaya.github.io/images/mert-selfie.jpeg",
